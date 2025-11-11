@@ -1,0 +1,92 @@
+button {
+   display: grid;
+   grid-template-rows: 120px 20px 15px 20px 40px;
+   height:255px;
+   width: 190px;
+   border-radius: 12px;
+   border-width: 1px;
+   border-style: solid;
+   background-color: white;
+   margin-top:0px;
+   box-shadow: 4px 4px 0 black; 
+}
+html, body {
+   height: 100%;
+}
+body {
+   background-color: rgb(242, 213, 74);
+   display: flex;
+   justify-content: center;
+   align-items: center; 
+}
+img {
+   width: 94%;
+   border-radius: 6px;
+   margin-left: 5px;
+   margin-top: 10px;
+}
+.div1 {
+   background-color: rgb(242, 213, 74);
+   height: 10px;
+   width: 40px;
+   margin-left: 5px;
+   font-size: 6px;
+   font-weight: 800;
+   font-family: figtree, arial;
+   
+   border-radius: 2px;
+   padding-top: 3px;
+   padding-bottom: 1px;
+}
+.div2 {
+   font-size: 6px;
+   font-weight: 600;
+   font-family: figtree, arial;
+   color:rgba(18, 18, 18, 1) ;
+   width: 70px;
+   margin-left: 5px;
+   margin-top: 2px;
+}
+.div3 {
+   font-size: 10px;
+   font-weight: 900;
+   font-family: figtree, arial;
+   color:rgba(18, 18, 18, 1) ;
+   width: 140px;
+   margin-left: 5px;
+   margin-top: 2px;
+   cursor: pointer;
+}
+.div3:hover {
+   color:  rgb(242, 213, 74);
+   transition: 0.3s;
+}
+.div4 {
+   font-size: 8px;
+   font-weight: 400;
+   font-family: figtree, arial;
+   color:rgba(107, 107, 107, 1) ;
+   width: 160px;
+   text-align: left;
+   line-height: 1.5;
+   margin-left: 5px;
+   margin-top: 2px;
+}
+.tn-grid {
+   display: grid;
+   grid-template-columns: 15px 70px ;
+}
+.tn {
+   width: 100%;
+   height: ;
+}
+.div5 {
+   font-size: 6px;
+   font-weight: 900;
+   font-family: figtree, arial;
+   color:rgba(18, 18, 18, 1) ;
+   text-align: left;
+   line-height: 1.5;
+   margin-left: 10px;
+   margin-top: 15px;
+}
